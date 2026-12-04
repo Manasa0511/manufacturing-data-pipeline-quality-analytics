@@ -307,9 +307,9 @@ KPIs: inspected, defective and good units, defect rate %. Charts: defects by pro
 
 ## Author
 
-
-GitHub: 
-LinkedIn: 
+**Manasa**
+GitHub: https://github.com/Manasa0511
+LinkedIn: https://www.linkedin.com/in/maruvada-manasa/
 
 
 
